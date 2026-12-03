@@ -31,6 +31,7 @@ A curated list of censorship circumvention tools
 - [libertea](https://github.com/VZiChoushaDui/Libertea) Easily install and manage a multi-protocol VPN server; with user management, auto fallback and auto update. uses Xray as backend.
 - [3x-ui](https://github.com/MHSanaei/3x-ui) An Advanced Web Panel • Built on Xray Core.
 - [s-ui](https://github.com/alireza0/s-ui) An Advanced Web Panel • Built on SagerNet/Sing-Box.
+- [vps2vpn](https://github.com/xydadada/vps2vpn) One-click VPN server for your own VPS with a web panel, multi-user subscription links and traffic limits. Uses Xray (VLESS-REALITY), Hysteria 2 and TUIC.
 
 ## GUI Clients
 
@@ -65,6 +66,7 @@ A curated list of censorship circumvention tools
 - [FlClash](https://github.com/chen08209/FlClash) A multi-platform proxy client based on ClashMeta.
 - [Nekory](https://github.com/MatsuriDayo/nekoray) A cross-platform GUI client, supports xray and sing-box as backend.
 - [v2rayN](https://github.com/2dust/v2rayN) A GUI client for Windows, supports [Xray core](https://github.com/XTLS/Xray-core), [v2fly core](https://github.com/v2fly/v2ray-core) and [others](https://github.com/2dust/v2rayN/wiki/List-of-supported-cores)
+- [vps2vpn-client](https://github.com/xydadada/vps2vpn-client) A simple Windows client powered by mihomo, with automatic failover between REALITY, Hysteria 2 and TUIC.
 
 ## Resources
 - [gfw.report](https://gfw.report)
