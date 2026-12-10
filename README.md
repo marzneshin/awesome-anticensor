@@ -42,6 +42,7 @@ A curated list of censorship circumvention tools
 - [saeeddev94/xray](https://github.com/SaeedDev94/Xray)
 - [husi](https://github.com/xchacha20-poly1305/husi)
 - [karing](https://github.com/KaringX/karing) Simple & Powerful proxy utility, Support routing rules for clash/sing-box.
+- [RahVPN](https://github.com/godplayerat-debug/RahVPN) Free, open-source anti-censorship VPN client with split tunneling.
 
 ### IOS
 - [karing](https://github.com/KaringX/karing) Simple & Powerful proxy utility, Support routing rules for clash/sing-box.
@@ -65,6 +66,7 @@ A curated list of censorship circumvention tools
 - [FlClash](https://github.com/chen08209/FlClash) A multi-platform proxy client based on ClashMeta.
 - [Nekory](https://github.com/MatsuriDayo/nekoray) A cross-platform GUI client, supports xray and sing-box as backend.
 - [v2rayN](https://github.com/2dust/v2rayN) A GUI client for Windows, supports [Xray core](https://github.com/XTLS/Xray-core), [v2fly core](https://github.com/v2fly/v2ray-core) and [others](https://github.com/2dust/v2rayN/wiki/List-of-supported-cores)
+- [RahVPN](https://github.com/godplayerat-debug/RahVPN) Free, open-source anti-censorship VPN client with split tunneling.
 
 ## Resources
 - [gfw.report](https://gfw.report)
