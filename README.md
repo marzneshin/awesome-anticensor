@@ -42,6 +42,7 @@ A curated list of censorship circumvention tools
 - [saeeddev94/xray](https://github.com/SaeedDev94/Xray)
 - [husi](https://github.com/xchacha20-poly1305/husi)
 - [karing](https://github.com/KaringX/karing) Simple & Powerful proxy utility, Support routing rules for clash/sing-box.
+- [Veloce](https://github.com/frank-vpl/Veloce) Android client powered by the Hiddify and Aether cores, with Cloudflare WARP profiles and region routing.
 
 ### IOS
 - [karing](https://github.com/KaringX/karing) Simple & Powerful proxy utility, Support routing rules for clash/sing-box.
@@ -53,18 +54,21 @@ A curated list of censorship circumvention tools
 - [Furious](https://github.com/LorenEteval/Furious/) A GUI proxy client based on PySide6. Support Xray-core & hysteria.
 - [FlClash](https://github.com/chen08209/FlClash) A multi-platform proxy client based on ClashMeta.
 - [Nekory](https://github.com/MatsuriDayo/nekoray) A cross-platform GUI client, supports xray and sing-box as backend.
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) Windows/Linux/macOS client powered by the Hiddify and Aether cores, with Cloudflare WARP profiles, region routing and TUN/system-proxy modes.
 
 ### MacOS
 - [Furious](https://github.com/LorenEteval/Furious/) A GUI proxy client based on PySide6. Support Xray-core & hysteria.
 - [FlClash](https://github.com/chen08209/FlClash) A multi-platform proxy client based on ClashMeta.
 - [sing-box VT](https://apps.apple.com/us/app/sing-box-vt/id6673731168)
 
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) Windows/Linux/macOS client powered by the Hiddify and Aether cores, with Cloudflare WARP profiles, region routing and TUN/system-proxy modes.
 
 ### Windows
 - [Furious](https://github.com/LorenEteval/Furious/) A GUI proxy client based on PySide6. Support Xray-core & hysteria.
 - [FlClash](https://github.com/chen08209/FlClash) A multi-platform proxy client based on ClashMeta.
 - [Nekory](https://github.com/MatsuriDayo/nekoray) A cross-platform GUI client, supports xray and sing-box as backend.
 - [v2rayN](https://github.com/2dust/v2rayN) A GUI client for Windows, supports [Xray core](https://github.com/XTLS/Xray-core), [v2fly core](https://github.com/v2fly/v2ray-core) and [others](https://github.com/2dust/v2rayN/wiki/List-of-supported-cores)
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) Windows/Linux/macOS client powered by the Hiddify and Aether cores, with Cloudflare WARP profiles, region routing and TUN/system-proxy modes.
 
 ## Resources
 - [gfw.report](https://gfw.report)
