@@ -69,3 +69,5 @@ A curated list of censorship circumvention tools
 ## Resources
 - [gfw.report](https://gfw.report)
 - [net4people/bbs](https://github.com/net4people/bbs)
+
+- [WRAITH](https://github.com/Amirzamani1l/WRAITH) Self-healing V2Ray/Xray terminal client: discovers public vmess configs, verifies real tunnel traffic, auto-switches on failure.
